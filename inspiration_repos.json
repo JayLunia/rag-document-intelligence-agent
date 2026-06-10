@@ -1,0 +1,37 @@
+[
+  {
+    "name": "LeDat98/NexusRAG",
+    "url": "https://github.com/LeDat98/NexusRAG",
+    "description": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking \u2014 with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models.",
+    "stars": 316,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "shrenik-jain/local-rag-agent",
+    "url": "https://github.com/shrenik-jain/local-rag-agent",
+    "description": "Private Document Intelligence. Ingest your files and receive grounded, citation-backed answers, fully offline.",
+    "stars": 1,
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "MHHamdan/docagentx-agentic-rag",
+    "url": "https://github.com/MHHamdan/docagentx-agentic-rag",
+    "description": "Agentic RAG system for document intelligence\u2014multi-agent PDF ingestion, retrieval, citation verification, evaluation dashboard, and human-in-the-loop review",
+    "stars": 1,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "teman67/EU-AI-Act-Compliance-Intelligence-Agent",
+    "url": "https://github.com/teman67/EU-AI-Act-Compliance-Intelligence-Agent",
+    "description": "A portfolio-ready Adaptive RAG agent built with LangGraph and ChromaDB that answers questions about the EU Artificial Intelligence Act using self-correcting retrieval, document grading, hallucination detection, and source citation tracking.",
+    "stars": 1,
+    "license": "MIT"
+  },
+  {
+    "name": "MohammadSamiullaBilagi/Secure-Doc-Intelligence",
+    "url": "https://github.com/MohammadSamiullaBilagi/Secure-Doc-Intelligence",
+    "description": "Secure Doc-Intelligence Agent is an enterprise-grade Agentic RAG system for Law, Tax, and Compliance. It securely ingests complex PDFs, supports OCR for scanned documents, and delivers hallucination-resistant answers with precise page-number citations using a self-correcting LangGraph workflow and isolated vector databases.",
+    "stars": 1,
+    "license": "NOASSERTION"
+  }
+]
